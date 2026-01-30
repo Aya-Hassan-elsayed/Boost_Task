@@ -1,59 +1,51 @@
-# RoleBasedDashboard
+# Angular Role-Based Dashboard
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.1.2.
+This is a simple Angular application demonstrating **role-based dashboards** using **PrimeNG** and **Tailwind CSS**.  
+It fetches data from different public APIs based on the selected role and displays it in a responsive table.
 
-## Development server
+---
 
-To start a local development server, run:
+## **Roles**
 
-```bash
-ng serve
-```
+The application supports the following roles:
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+| Role       | Description                              |
+|-----------|------------------------------------------|
+| Admin     | Accesses user data                        |
+| User      | Accesses product data                     |
+| Manager   | Accesses todo data                         |
+| Instructor| Accesses posts data                        |
 
-## Code scaffolding
+---
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+## **Public APIs Used**
 
-```bash
-ng generate component component-name
-```
+| Role       | API Endpoint                                 |
+|-----------|----------------------------------------------|
+| Admin     | [https://dummyjson.com/users](https://dummyjson.com/users) |
+| User      | [https://fakestoreapi.com/products](https://fakestoreapi.com/products) |
+| Manager   | [https://dummyjson.com/todos](https://dummyjson.com/todos) |
+| Instructor| [https://dummyjson.com/posts](https://dummyjson.com/posts) |
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+---
 
-```bash
-ng generate --help
-```
+## **Project Features**
 
-## Building
+- Role selection page using **PrimeNG AutoComplete**.
+- Route protection using **Angular Route Guard**.
+- Dynamic UI rendering using **Signals and Directives** (no `*ngIf` for data fields).
+- Fetching data from public APIs based on role.
+- Responsive table view with alternate row colors.
+- PrimeNG **Buttons** for Continue and Logout.
+- Loading and error handling for API requests.
 
-To build the project run:
+---
 
-```bash
-ng build
-```
+## **How to Run**
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
-
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
+1. Clone the repository:
 
 ```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+git clone <your-repo-link>
+cd <repo-folder>
+ To start => ng serve

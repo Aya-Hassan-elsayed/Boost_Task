@@ -1,0 +1,41 @@
+<div class="relative w-full h-screen overflow-hidden">
+
+  <div
+    class="bg-illustration absolute top-0 left-0 w-full h-full z-10"
+  ></div>
+
+<div class="absolute inset-0 flex items-center justify-center z-20">
+  <p-card header="Welcome!" class="w-96 card">
+  <ng-template pTemplate="content">
+    <div class="flex flex-col gap-4 text-center">
+
+      <h2 class="text-xl font-bold text-gray-800">
+        Select Your Role
+      </h2>
+
+      <p-autoComplete
+        [(ngModel)]="selectedRole"
+        [suggestions]="filteredRoles"
+        (completeMethod)="searchRole($event)"
+        field="label"
+        placeholder="Choose a role"
+        [dropdown]="true"
+        class="w-full">
+      </p-autoComplete>
+
+      <button
+        pButton
+        type="button"
+        label="Continue"
+        class="w-full bg-yellow-500 hover:bg-yellow-600 text-white font-bold py-2 rounded"
+        [disabled]="!selectedRole"
+        (click)="continue()" >
+      </button>
+
+    </div>
+  </ng-template>
+</p-card>
+
+</div>
+
+
